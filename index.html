@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090812">
+<title>Kasongo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<header class="header">
+<div class="logo">B<span>azuu</span> ✨</div>
+<div class="header-actions">
+<button onclick="openSearch()">⌕</button>
+<button onclick="showPage('notifications')">🔔</button>
+</div>
+</header>
+<main id="page" class="page"></main>
+<nav class="bottom-nav">
+<button id="nav-home" onclick="showPage('home')"><strong>⌂</strong><span>Home</span></button>
+<button id="nav-videos" onclick="showPage('videos')"><strong>▶</strong><span>Videos</span></button>
+<button class="create-button" onclick="openCreate()">+</button>
+<button id="nav-chat" onclick="showPage('chat')"><strong>◌</strong><span>Chat</span></button>
+<button id="nav-profile" onclick="showPage('profile')"><strong>◯</strong><span>Profile</span></button>
+</nav>
+</div>
+<div id="createModal" class="modal">
+<div class="modal-box">
+<button class="close-button" onclick="closeCreate()">×</button>
+<h2>Create on Kasongo</h2>
+<textarea id="postText" placeholder="What's on your mind?"></textarea>
+<div class="upload-options">
+<button onclick="photoMessage()">📷 Photo</button>
+<button onclick="videoMessage()">🎥 Video</button>
+<button onclick="pollMessage()">🗳️ Poll</button>
+</div>
+<button class="publish-button" onclick="publishPost()">Publish</button>
+</div>
+</div>
+<div id="toast" class="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
